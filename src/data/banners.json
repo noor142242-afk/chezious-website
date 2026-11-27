@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Cheezy Bites crispy chicken burger",
+    "desktop": "/assets/cheezy-bites-hero.png",
+    "mobile": "/assets/cheezy-bites-hero.png"
+  },
+  {
+    "name": "Cheezy Bites cheesy pizza and wings",
+    "desktop": "/assets/cheezy-bites-pizza-hero.png",
+    "mobile": "/assets/cheezy-bites-pizza-hero.png"
+  },
+  {
+    "name": "Cheezy Bites crispy chicken meal",
+    "desktop": "/assets/cheezy-bites-chicken-hero.png",
+    "mobile": "/assets/cheezy-bites-chicken-hero.png"
+  }
+]

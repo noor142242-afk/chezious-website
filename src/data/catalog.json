@@ -1,0 +1,2965 @@
+[
+  {
+    "id": "6ae1f3cfb98b6ba3e2e32764",
+    "name": "New Arrival",
+    "image": "/assets/1793194158368-1790584795130-Chicken_Strips_Thumbnail.png",
+    "priority": 0,
+    "products": [
+      {
+        "id": "6ab82175b261111fb2889cc5",
+        "name": "Chicken Strips",
+        "description": "3 Chicken Strips with a sauce to choose",
+        "price": 390,
+        "image": "/assets/1790584795130-Chicken_Strips_Thumbnail.png",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 390,
+                "name": "3 Chicken Strips"
+              }
+            ],
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "isRequired": true
+          },
+          {
+            "title": "Sauce",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Chilli Lime"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Santa Fe"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Ranch"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Honey Mustard"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Chipotle"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6a429db52588f1deabd1e5b8",
+    "name": "Thin Crust Pizza",
+    "image": "/assets/1790940091893-Vegetable_Pizza.jpg",
+    "priority": 2,
+    "products": []
+  },
+  {
+    "id": "6920915f27e4226ad3eecec6",
+    "name": "Malai Tikka",
+    "image": "/assets/1775130480806-Malai_Tikka_-_800x800.png",
+    "priority": 7,
+    "products": [
+      {
+        "id": "6968add4757aa82b07e6c14b",
+        "name": "Malai Tikka",
+        "description": "A flavorful Pizza loaded with fresh BBQ Malai Tikka chunks and topped with a swirl of our Signature White Sauce.",
+        "price": 1530,
+        "image": "/assets/1784808345402-Malai_Tikka_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 1530,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 2340,
+                "name": "Large "
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "68b8394ee9de55c739e9c042",
+    "name": "Beef Pepperoni Pizza",
+    "image": "/assets/1775116241933-800_X_800_PIZZA.jpg",
+    "priority": 8,
+    "products": [
+      {
+        "id": "69fde818283c4e99f69ab0fc",
+        "name": "Beef Pepperoni Pan Crust",
+        "description": "Freshly baked pan crust, soft inside and golden-crisp outside, topped with beef pepperoni, mozzarella cheese, and rich marinara sauce.",
+        "price": 1480,
+        "image": "/assets/1784808662311-Beef_Pepperoni_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 650,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 1480,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1960,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 3050,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579c9391659fb303c2337ef",
+    "name": "Starters",
+    "image": "/assets/1775308190148-Calzone_chunks.jpg",
+    "priority": 12,
+    "products": [
+      {
+        "id": "6579dce91659fb303c23411c",
+        "name": "Cheezy Sticks",
+        "description": "Freshly baked bread filled with the yummiest Cheese blend to satisfy your cravings.",
+        "price": 600,
+        "image": "/assets/1785076398748-Cheezy_Sticks_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dd851659fb303c2341a9",
+        "name": "Oven Baked Wings",
+        "description": "Fresh Oven baked wings served with Dip Sauce. ",
+        "price": 580,
+        "image": "/assets/1785076351620-Oven_Baked_Wings_optimized_500.jpg",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "789",
+                "isAvailable": true,
+                "price": 580,
+                "name": "6pcs"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "5625",
+                "isAvailable": true,
+                "price": 1100,
+                "name": "12pcs"
+              }
+            ],
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579de431659fb303c23426a",
+        "name": "Flaming Wings",
+        "description": "Fresh oven baked wings tossed in hot Peri Peri Sauce and served with Dip Sauce. ",
+        "price": 620,
+        "image": "/assets/1785076374921-Flaming_Wings_optimized_500.jpg",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "869",
+                "isAvailable": true,
+                "price": 620,
+                "name": "6pcs"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "963",
+                "isAvailable": true,
+                "price": 1190,
+                "name": "12pcs"
+              }
+            ],
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579df051659fb303c234332",
+        "name": "Calzone Chunks",
+        "description": "4 pcs Stuffed Calzone Chunks served with Sauce & Fries.",
+        "price": 1100,
+        "image": "/assets/1785076419712-Calzone_Chunks_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579df6f1659fb303c2343af",
+        "name": "Arabic Rolls",
+        "description": "4 pcs Arabic Rolls stuffed with the yummiest mix served with sauce.",
+        "price": 660,
+        "image": "/assets/1785076465427-Arabic_Rolls_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dfaf1659fb303c234424",
+        "name": "Behari Rolls",
+        "description": "4 pcs Behari Rolls stuffed with the yummiest mix served with sauce.",
+        "price": 660,
+        "image": "/assets/1785076443054-Behari_Rolls_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579c97f1659fb303c23382c",
+    "name": "Somewhat Local",
+    "image": "/assets/1775308243643-Chicken_tandoori.jpg",
+    "priority": 13,
+    "products": [
+      {
+        "id": "6579d70d1659fb303c233d03",
+        "name": "Chicken Tikka",
+        "description": "Topping of Chicken tikka chunks with savoury onion",
+        "price": 660,
+        "image": "/assets/1784807115169-Chicken_Tikka_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579d7bc1659fb303c233d6b",
+        "name": "Chicken Fajita",
+        "description": "An authentic taste of fajita marinated Chicken, Onion and Bell Peppers.",
+        "price": 660,
+        "image": "/assets/1784809113937-Chicken_Fajita_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579d8b81659fb303c233dfb",
+        "name": "Chicken Lover",
+        "description": "Extreme quantity of Chicken and Onion with rich Mozzarella Cheese.",
+        "price": 660,
+        "image": "/assets/1784807031821-Chicken_Lover_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579d9821659fb303c233e7d",
+        "name": "Chicken Tandoori",
+        "description": "Our traditionally developed Tandoori Chicken with Onion, Olives, Jalapeno and Tomato Sauce.",
+        "price": 660,
+        "image": "/assets/1784807069412-Chicken_Tandoori_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579da2d1659fb303c233f10",
+        "name": "Hot n Spicy",
+        "description": "Hot and Spicy Chicken Onion with Jalapeno.",
+        "price": 660,
+        "image": "/assets/1784807336850-Hot_n_Spicy__1_.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dae01659fb303c233fd9",
+        "name": "Vegetable Pizza",
+        "description": "Vegetables with Pizza Sauce and Cheese. ",
+        "price": 660,
+        "image": "/assets/1784807367856-Vegetable_Pizza__1_.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1247",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "987",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "9856",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "6325",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579cd6d1659fb303c23392c",
+    "name": "Somewhat Sooper",
+    "image": "/assets/1775308784454-Euro.jpg",
+    "priority": 14,
+    "products": [
+      {
+        "id": "6579da9c1659fb303c233f83",
+        "name": "Euro",
+        "description": "A delightful combination of specially Marinated Smoked Chicken with Bell Pepper, Mushrooms and Tomatoes. \n",
+        "price": 660,
+        "image": "/assets/1784808135823-Euro_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "A1123",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "A1124",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "As1233",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "As2233",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dc071659fb303c234073",
+        "name": "Chicken Supreme",
+        "description": "A combination of 3 Flavors of Chicken, Black Olives, Mushrooms, Bell Pepper and Onion with Tomato Sauce. \n\n",
+        "price": 660,
+        "image": "/assets/1784808086343-Chicken_Supreme_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "asnn333",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Asd888",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Asm887",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Az44546",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dd191659fb303c23415c",
+        "name": "Black Pepper Tikka",
+        "description": "A Blend of Marinated Black Pepper Chicken, Onion and Bell Pepper. \n",
+        "price": 660,
+        "image": "/assets/1784807580695-Black_Pepper_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "ass2366",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "azx3876",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Av5654",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "apo8876",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dec61659fb303c2342f1",
+        "name": "Sausage Pizza",
+        "description": "Chicken Sausages, Pizza Sauce, and Cheese. \n\n",
+        "price": 660,
+        "image": "/assets/1784807831317-Chicken_Sausage_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "aqw878",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Adf878",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Adf4568",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Avt8787",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579df9d1659fb303c2343f3",
+        "name": "Cheese Lover Pizza",
+        "description": "Yummiest Blend of Cheese and Pizza Sauce\n\n",
+        "price": 660,
+        "image": "/assets/1784807730388-Cheese_Lover_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Acc878",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Asd776",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "aqw876",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "Aqwe444",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "67cc684a02d48d21b0e70a2f",
+        "name": "Chicken Mushroom",
+        "description": "Tender Chunks of Marinated Grilled Chicken Tikka, Lots of Mushrooms, Onion and Tomato Sauce\n",
+        "price": 660,
+        "image": "/assets/1784807757334-Chicken_Mushroom_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation ",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d09c1659fb303c233baf",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 660,
+                "name": "Small"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 1290,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1770,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 2860,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579cd941659fb303c233966",
+    "name": "Cheezy Treats",
+    "image": "/assets/1775115539843-Cheezy_Treats.jpg",
+    "priority": 15,
+    "products": [
+      {
+        "id": "6579da771659fb303c233f52",
+        "name": "Behari Kabab",
+        "description": "Enjoy Special Chicken Behari Kabab, Grilled Chicken with Onion Jalapenos and Ginger Garnishing. ",
+        "price": 1480,
+        "image": "/assets/1784805087329-Behari_Kebab_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 1480,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 1960,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 3050,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579daea1659fb303c234006",
+        "name": "Chicken Extreme",
+        "description": "Combination of 3 Flavors of Chicken with Onion Bell Pepper, Green Olives, Mushrooms and Special Sauce. ",
+        "price": 1480,
+        "image": "/assets/1784805113081-Chicken_Extreme_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 1480,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 1960,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 3050,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579cde21659fb303c2339cf",
+    "name": "Pizza Deals",
+    "image": "/assets/1775308920609-Large_Pizza_Deal.jpg",
+    "priority": 16,
+    "products": [
+      {
+        "id": "6579f2e91659fb303c234e2f",
+        "name": "Small Pizza Deal",
+        "description": "Enjoy Any Flavor From Our Local Or Sooper Flavor Category Along with Regular Soft Drink",
+        "price": 720,
+        "image": "/assets/1787053483735-Small_Pizza_Deal.jpg",
+        "options": [
+          {
+            "title": "Pizza Flavours",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Tikka",
+                "SKU": "13",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Fajit",
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Lover",
+                "SKU": "11",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Tandoori",
+                "SKU": "10",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Hot N Spicy",
+                "SKU": "9",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Euro",
+                "SKU": "8",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Supreme",
+                "SKU": "7",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Black Pepper Tikka",
+                "SKU": "6",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Mushroom",
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Sausage Pizza",
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepperoni Pizza",
+                "SKU": "3",
+                "isAvailable": false
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Vegetable Pizza",
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Cheese Lover Pizza",
+                "SKU": "1",
+                "isAvailable": true
+              }
+            ]
+          },
+          {
+            "title": "Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "13",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "15",
+                "isAvailable": true
+              }
+            ]
+          }
+        ],
+        "addOnsIds": [
+          {
+            "id": "6579d09c1659fb303c233baf",
+            "isRequired": false,
+            "limit": 0
+          }
+        ]
+      },
+      {
+        "id": "657a04b21659fb303c235571",
+        "name": "Regular Pizza Deal",
+        "description": "1 Regular Pizza and 2 Regular Drinks.",
+        "price": 1390,
+        "image": "/assets/1787053510070-Medium_Pizza_Deal.jpg",
+        "options": [
+          {
+            "title": "Pizza Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Tikka",
+                "SKU": "0",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Fajita",
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Lover",
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Tandoori",
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Hot N Spicy",
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Euro",
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Supreme",
+                "SKU": "6",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Black Pepper Tikka",
+                "SKU": "7",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Mushroom",
+                "SKU": "8",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Sausage Pizza",
+                "SKU": "9",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepperoni Pizza",
+                "SKU": "10",
+                "isAvailable": false
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Vegetable Pizza",
+                "SKU": "11",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Cheese Lover Pizza",
+                "SKU": "12",
+                "isAvailable": true
+              }
+            ]
+          },
+          {
+            "title": "1st Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "7up",
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "6",
+                "isAvailable": true
+              }
+            ]
+          },
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "0"
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "Mirinda",
+                "SKU": "2"
+              },
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "Cola Next",
+                "SKU": "3"
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              }
+            ],
+            "title": "2nd Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false
+          }
+        ],
+        "addOnsIds": [
+          {
+            "isRequired": false,
+            "limit": 0,
+            "id": "6579d0ed1659fb303c233bbc"
+          }
+        ]
+      },
+      {
+        "id": "657a06151659fb303c2355fd",
+        "name": "Large Pizza Deal",
+        "description": "Any Flavor from Local Love or Over the Sea Flavor Category & 1 Liter Drink. ",
+        "price": 1900,
+        "image": "/assets/1787053542950-Large_Pizza_Deal.jpg",
+        "options": [
+          {
+            "title": "Pizza Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Tikka",
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Fajita",
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Lover",
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Tandoori",
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Hot N Spicy",
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Euro",
+                "SKU": "6",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Supreme",
+                "SKU": "7",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Black Pepper Tikka",
+                "SKU": "8",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Chicken Mushroom",
+                "SKU": "9",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Sausage Pizza",
+                "SKU": "10",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepperoni Pizza",
+                "SKU": "11",
+                "isAvailable": false
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Vegetable Pizza",
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Cheese Lover Pizza",
+                "SKU": "13",
+                "isAvailable": true
+              }
+            ]
+          },
+          {
+            "title": "Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "7up",
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "name": "fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "6",
+                "isAvailable": true
+              }
+            ]
+          }
+        ],
+        "addOnsIds": [
+          {
+            "id": "6579d1161659fb303c233bc9",
+            "isRequired": false,
+            "limit": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6579cdba1659fb303c233994",
+    "name": "Sandwiches & Platters",
+    "image": "/assets/1775308470766-Special_Roasted_Platter.jpg",
+    "priority": 17,
+    "products": [
+      {
+        "id": "6579de9a1659fb303c2342b3",
+        "name": "Mexican Sandwich",
+        "description": "Mozzarella dipped black pepper chicken topped with garlic sauce and tomatoes served in baked bread",
+        "price": 880,
+        "image": "/assets/1785074632107-Mexican_Sandwich_optimized_500.jpeg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579df601659fb303c234381",
+        "name": "Pizza Stacker",
+        "description": "A unique blend of delicious sauce, crispy chicken and baked bread",
+        "price": 880,
+        "image": "/assets/1785074683964-Pizza_Stacker_optimized_500.jpeg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579dfba1659fb303c234453",
+        "name": "Euro Sandwich",
+        "description": "Mozzarella dipped tikka chicken topped with garlic sauce and pineapple",
+        "price": 880,
+        "image": "/assets/1785074409254-Euro_Sandwich_optimized_500.jpeg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579e0051659fb303c23449d",
+        "name": "Classic Roll Platter",
+        "description": "4 pcs Behari Rolls, 4 pcs Arabic Rolls served with Fries & Sauce. ",
+        "price": 1150,
+        "image": "/assets/1785074486765-Classic_Roll_Platter_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6ac519a2b261111fb2971508",
+        "name": "Special Roasted Platter.",
+        "description": "4 pcs Behari Rolls, 6 pcs Wings Served with Fries & Sauce. ",
+        "price": 1150,
+        "image": "/assets/1791302166598-ce1c9f28-9ac4-449f-97e5-053e5cc66e3a.jpg",
+        "options": [],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579ce041659fb303c233a0a",
+    "name": "Special Pizza",
+    "image": "/assets/1775308520529-Crown_Crust_Pizza.jpg",
+    "priority": 18,
+    "products": [
+      {
+        "id": "6579edc41659fb303c234acb",
+        "name": "Crown Crust",
+        "description": "Scrumptious Pizza with a yummy blend of Grilled Chicken, Olives, Onion, Capsicum and Special Sauce. ",
+        "price": 1480,
+        "image": "/assets/1784808300617-Crown_Crust_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "963",
+                "isAvailable": true,
+                "price": 1480,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "753",
+                "isAvailable": true,
+                "price": 1960,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1571659fb303c233bd6",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "2496",
+                "isAvailable": true,
+                "price": 3050,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579edfc1659fb303c234b37",
+        "name": "Stuff Crust Pizza",
+        "description": "Special Chicken, Green Olives, Mushrooms, with the Crust filled with Cheese Or Kebab. ",
+        "price": 1530,
+        "image": "/assets/1784808325206-Stuffed_Crust__Cheese_.jpg",
+        "options": [
+          {
+            "title": "Edge Filling",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Kebab",
+                "SKU": "343",
+                "isAvailable": true
+              },
+              {
+                "name": "Cheese",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "353",
+                "isAvailable": true
+              }
+            ],
+            "isRequired": true
+          },
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "q34",
+                "isAvailable": true,
+                "price": 1530,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "4325",
+                "isAvailable": true,
+                "price": 2340,
+                "name": "Large"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "345",
+                "isAvailable": true,
+                "price": 3380,
+                "name": "Party"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6968add4757aa82b07e6c14b",
+        "name": "Malai Tikka",
+        "description": "A flavorful Pizza loaded with fresh BBQ Malai Tikka chunks and topped with a swirl of our Signature White Sauce.",
+        "price": 1530,
+        "image": "/assets/1784808345402-Malai_Tikka_Pan.jpg",
+        "options": [
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d0ed1659fb303c233bbc",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 1530,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "id": "6579d1161659fb303c233bc9",
+                    "limit": 0,
+                    "isRequired": false
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 2340,
+                "name": "Large "
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579ce281659fb303c233a3c",
+    "name": "Somewhat Amazing",
+    "image": "/assets/1775115900667-somewhat_Amazing.jpg",
+    "priority": 19,
+    "products": [
+      {
+        "id": "6579f0fc1659fb303c234d54",
+        "name": "Somewhat Amazing 1",
+        "description": "2 Bazinga, Regular Fries, 2 Regular Drinks",
+        "price": 1190,
+        "image": "/assets/1785076094635-Somewhat_Amazing_1_optimized_500.jpg",
+        "options": [
+          {
+            "title": "Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "123",
+                "isAvailable": true
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "124",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "135",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "13",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "14",
+                "isAvailable": true
+              }
+            ]
+          },
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "0"
+              },
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "7up",
+                "SKU": "1"
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "Cola Next",
+                "SKU": "3"
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              }
+            ],
+            "title": "2nd Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false
+          }
+        ],
+        "addOnsIds": [
+          {
+            "isRequired": false,
+            "limit": 0,
+            "id": "6579efed1659fb303c234ccd"
+          }
+        ]
+      },
+      {
+        "id": "657a007b1659fb303c235367",
+        "name": "Somewhat Amazing 2",
+        "description": "2 Bazinga Burger, 2 pcs Chicken, Large Fries, 2 Regular Drink",
+        "price": 1670,
+        "image": "/assets/1785075989013-Somewhat_Amazing_2_optimized_500.jpg",
+        "options": [
+          {
+            "title": "Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "13",
+                "isAvailable": true
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "45",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "123",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "132",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "21",
+                "isAvailable": true
+              }
+            ]
+          },
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "isAvailable": true,
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "1"
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              }
+            ],
+            "title": "2nd Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false
+          }
+        ],
+        "addOnsIds": [
+          {
+            "id": "6579efed1659fb303c234ccd",
+            "isRequired": false,
+            "limit": 0
+          }
+        ]
+      },
+      {
+        "id": "657a01dc1659fb303c235443",
+        "name": "Somewhat Amazing 3",
+        "description": "3 Bazinga Burger, Large Fries, 1 Liter Drink",
+        "price": 1800,
+        "image": "/assets/1787056340391-Somewhat_Amazing_3.jpg",
+        "options": [
+          {
+            "title": "Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "1223",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "23",
+                "isAvailable": true
+              }
+            ]
+          }
+        ],
+        "addOnsIds": [
+          {
+            "id": "6579f0361659fb303c234ce6",
+            "isRequired": false,
+            "limit": 0
+          }
+        ]
+      },
+      {
+        "id": "657a02db1659fb303c2354bf",
+        "name": "Somewhat Amazing 4",
+        "description": "3 Bazinga Burger, 3 pcs Chicken, 1 Liter Drink",
+        "price": 2050,
+        "image": "/assets/1787056441322-Somewhat_Amazing_4.jpg",
+        "options": [
+          {
+            "title": "Drink Flavour",
+            "isRequired": true,
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "44",
+                "isAvailable": true
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "34",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "35",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "12",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "14",
+                "isAvailable": true
+              }
+            ]
+          }
+        ],
+        "addOnsIds": [
+          {
+            "isRequired": false,
+            "limit": 0,
+            "id": "6579f0361659fb303c234ce6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6579ce4a1659fb303c233a76",
+    "name": "Pastas",
+    "image": "/assets/1775115649089-pastas.jpg",
+    "priority": 20,
+    "products": [
+      {
+        "id": "6579dc7f1659fb303c2340cd",
+        "name": "Fettuccine Alfredo Pasta",
+        "description": "Pasta made in the yummiest White Sauce With Chicken Chunks Topped with Cheese. \n",
+        "price": 1000,
+        "image": "/assets/1785074728419-Fettuccine_Alfredo_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579ecb11659fb303c234a05",
+        "name": " Crunchy Chicken Pasta",
+        "description": "Yummiest Macaroni Pasta in White Sauce topped with Crispy Chicken and Cheese. ",
+        "price": 910,
+        "image": "/assets/1785074925097-Crunchy_Chicken_Pasta_optimized_500.jpg",
+        "options": [],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579ce651659fb303c233aa5",
+    "name": "Burgerz",
+    "image": "/assets/1775308623340-Burgers.jpg",
+    "priority": 21,
+    "products": [
+      {
+        "id": "6579e7f51659fb303c23472e",
+        "name": "Reggy Burger",
+        "description": "Perfectly fried chicken patty with fresh lettuce and sauce in a cornmeal/ corn dusted bun\n",
+        "price": 380,
+        "image": "/assets/1785073234670-Reggy_Burger__1_.jpg",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "123",
+                "isAvailable": true,
+                "price": 380,
+                "name": "Only Burger"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "limit": 1,
+                    "id": "65d343b257ce968e36a33a71",
+                    "isRequired": true
+                  }
+                ],
+                "SKU": "124",
+                "isAvailable": true,
+                "price": 670,
+                "name": "Fries + Reg drink"
+              }
+            ],
+            "title": "Combo",
+            "isMultiSelectable": false,
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": [
+          {
+            "id": "6579e6731659fb303c2346b1",
+            "isRequired": false,
+            "limit": 0
+          }
+        ]
+      },
+      {
+        "id": "6579ec3c1659fb303c234990",
+        "name": "Bazinga Burger",
+        "description": "Crispy fried to perfection boneless thigh with mayo and lettuce held in a corn dusted bun\n",
+        "price": 540,
+        "image": "/assets/1785073097896-Bazinga_Burger__1_.jpg",
+        "options": [
+          {
+            "title": "Combo",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "3445",
+                "isAvailable": true,
+                "price": 540,
+                "name": "Only Burger"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "limit": 1,
+                    "id": "6579e30e1659fb303c2345b1",
+                    "isRequired": true
+                  }
+                ],
+                "SKU": "24",
+                "isAvailable": true,
+                "price": 830,
+                "name": "Fries + Reg Drink"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": [
+          {
+            "id": "6579e6731659fb303c2346b1",
+            "isRequired": false,
+            "limit": 0
+          }
+        ]
+      },
+      {
+        "id": "66e16866e0f4ecd061d09061",
+        "name": "Bazooka",
+        "description": "Tender, spicy chicken strips paired with mayo, pickles, jalapeños, and signature stacker sauce, all wrapped in a warm tortilla.",
+        "price": 600,
+        "image": "/assets/1787056596229-Bazinga_Wrap.jpg",
+        "options": [
+          {
+            "title": "Combo",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 600,
+                "name": "Bazooka"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "limit": 1,
+                    "id": "65d343b257ce968e36a33a71",
+                    "isRequired": true
+                  }
+                ],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 890,
+                "name": "Fries + Reg Drink"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579ce8b1659fb303c233ae0",
+    "name": "Side Orders",
+    "image": "/assets/1775115783934-side_order.jpg",
+    "priority": 22,
+    "products": [
+      {
+        "id": "6579ef711659fb303c234c88",
+        "name": "Fries",
+        "description": ".",
+        "price": 210,
+        "image": "/assets/1785075336741-Fries_Large_optimized_500.jpg",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "Fr543",
+                "isAvailable": true,
+                "price": 210,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "sw7765",
+                "isAvailable": true,
+                "price": 340,
+                "name": "Large"
+              }
+            ],
+            "title": "Vriation",
+            "isMultiSelectable": false,
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579f0861659fb303c234d06",
+        "name": "Chicken Nuggets",
+        "description": "5 Pcs",
+        "price": 430,
+        "image": "/assets/1785075308192-Nuggets_1_optimized_500.jpg",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "Nu124",
+                "isAvailable": true,
+                "price": 430,
+                "name": "Only Nuggets"
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "limit": 1,
+                    "id": "65d343b257ce968e36a33a71",
+                    "isRequired": true
+                  }
+                ],
+                "SKU": "nuxddr",
+                "isAvailable": true,
+                "price": 720,
+                "name": "Fries + Drink"
+              }
+            ],
+            "title": "Combo",
+            "isMultiSelectable": false,
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "657c16ceb968a1d8bd91f740",
+        "name": "Fried Chicken ",
+        "description": "Crispy Chicken",
+        "price": 710,
+        "image": "/assets/1785075266312-Fried_Chicken_optimized_500.jpg",
+        "options": [
+          {
+            "title": "Combo",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Only Chicken Piece",
+                "SKU": "0",
+                "isAvailable": true
+              },
+              {
+                "addOnsIds": [
+                  {
+                    "limit": 1,
+                    "isRequired": true,
+                    "id": "65d343b257ce968e36a33a71"
+                  }
+                ],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 290,
+                "name": "Fries + Reg Drink"
+              }
+            ],
+            "isRequired": true
+          },
+          {
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 290,
+                "name": "1 Pcs"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 710,
+                "name": "3 Pcs"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6ab82175b261111fb2889cc5",
+        "name": "Chicken Strips",
+        "description": "3 Chicken Strips with a sauce to choose",
+        "price": 390,
+        "image": "/assets/1790584795130-Chicken_Strips_Thumbnail.png",
+        "options": [
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 390,
+                "name": "3 Chicken Strips"
+              }
+            ],
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "isRequired": true
+          },
+          {
+            "title": "Sauce",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Chilli Lime"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Santa Fe"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Ranch"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Honey Mustard"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true,
+                "price": 0,
+                "name": "Chipotle"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6579cebc1659fb303c233b1a",
+    "name": "Addons",
+    "image": "/assets/1775308161103-Mayo_Dip.jpg",
+    "priority": 23,
+    "products": [
+      {
+        "id": "6579ed6a1659fb303c234a84",
+        "name": "Juice",
+        "description": ".",
+        "price": 60,
+        "image": "/assets/1785072400899-Juice__1_.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579edc61659fb303c234af8",
+        "name": "Mayo Dip",
+        "description": ".",
+        "price": 80,
+        "image": "/assets/1787056711885-Dip_Sauce.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6579ee4e1659fb303c234b8a",
+        "name": "Water Small",
+        "description": ".",
+        "price": 60,
+        "image": "/assets/1787056689425-Water_Bottle.jpg",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6ab2a43eb261111fb2b1f05d",
+        "name": "Diet Drink",
+        "description": "Diet Drink",
+        "price": 95,
+        "image": "/assets/1790092350356-1775112086937-Cold_Drink.jpg",
+        "options": [
+          {
+            "title": "Flavour",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 95,
+                "name": "Diet 7up"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": false,
+                "price": 95,
+                "name": "Diet Pepsi"
+              }
+            ],
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      },
+      {
+        "id": "6aba9e37b261111fb2dd818f",
+        "name": "Chilli Lime",
+        "description": "Chilli Lime",
+        "price": 80,
+        "image": "/assets/1790615095381-Chilli_Lime.png",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6aba9eaeb261111fb2dda71c",
+        "name": "Chipotle",
+        "description": "Chipotle",
+        "price": 80,
+        "image": "/assets/1790615214005-Chipotle.png",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6abaa775b261111fb2e00e23",
+        "name": "Honey Mustard",
+        "description": "Honey Mustard",
+        "price": 80,
+        "image": "/assets/1790617461197-Honey_Mustard.png",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6abaa7fab261111fb2e0311d",
+        "name": "Ranch",
+        "description": "Ranch",
+        "price": 80,
+        "image": "/assets/1790617594801-Ranch.png",
+        "options": [],
+        "addOnsIds": []
+      },
+      {
+        "id": "6abaa876b261111fb2e05009",
+        "name": "Santa Fe",
+        "description": "Santa Fe",
+        "price": 80,
+        "image": "/assets/1790617718884-Santa_Fe.png",
+        "options": [],
+        "addOnsIds": []
+      }
+    ]
+  },
+  {
+    "id": "6810a10deef281f07e3c2e98",
+    "name": "Soft Drinks",
+    "image": "/assets/1775118499372-Cold_Drink.jpg",
+    "priority": 24,
+    "products": [
+      {
+        "id": "6579ee941659fb303c234bef",
+        "name": "Soft Drink",
+        "description": "..",
+        "price": 95,
+        "image": "/assets/1775118532012-Cold_Drink.jpg",
+        "options": [
+          {
+            "title": "Drink Flavour",
+            "isMultiSelectable": false,
+            "variations": [
+              {
+                "addOnsIds": [],
+                "price": 0,
+                "name": "Pepsi",
+                "SKU": "0",
+                "isAvailable": true
+              },
+              {
+                "name": "7up",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true
+              },
+              {
+                "name": "Mirinda",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true
+              },
+              {
+                "name": "Cola Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "3",
+                "isAvailable": true
+              },
+              {
+                "name": "Rango Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "4",
+                "isAvailable": true
+              },
+              {
+                "name": "Fizup Next",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "5",
+                "isAvailable": true
+              },
+              {
+                "name": "Pepsi Diet ",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "6",
+                "isAvailable": false
+              },
+              {
+                "name": "7up Diet",
+                "price": 0,
+                "addOnsIds": [],
+                "SKU": "7",
+                "isAvailable": false
+              }
+            ],
+            "isRequired": true
+          },
+          {
+            "variations": [
+              {
+                "addOnsIds": [],
+                "SKU": "0",
+                "isAvailable": true,
+                "price": 95,
+                "name": "Regular"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "1",
+                "isAvailable": true,
+                "price": 175,
+                "name": "1 Liter Drink"
+              },
+              {
+                "addOnsIds": [],
+                "SKU": "2",
+                "isAvailable": true,
+                "price": 200,
+                "name": "1.5 Liter Drink"
+              }
+            ],
+            "title": "Variation",
+            "isMultiSelectable": false,
+            "isRequired": true
+          }
+        ],
+        "addOnsIds": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,695 @@
+[
+  {
+    "id": "6b05397524e0870d08e58e62",
+    "name": "Cheezious Sahiwal Palm View",
+    "address": "Palm View Market, Madhali Road, Sahiwal, Pakistan",
+    "city": "Sahiwal",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.69350997468964, 73.08704708650738]
+    }
+  },
+  {
+    "id": "6aae8c02b261111fb217c5ea",
+    "name": "Kala Shah Kaku",
+    "address": "P7P8+3JP KSK Bus Stop, Grand Trunk Rd, Kala Shah Kaku, Pakistan",
+    "city": "Kala Shah Kaku",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.7376819, 74.2648198]
+    }
+  },
+  {
+    "id": "6a79c4f3e3c61e212bffb23c",
+    "name": "G-15 Islamabad",
+    "address": "Shop no 3, GT Rd, Jammu & Kashmir Housing Society G-15, Islamabad, 44150, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6419831, 72.92131499999999]
+    }
+  },
+  {
+    "id": "6a05d665e5c58e93323bb5de",
+    "name": "Bahria Town Lahore",
+    "address": "Facing Clock Chowk, Lavandus Block Bahria Town, Lahore, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.3631413, 74.1859015]
+    }
+  },
+  {
+    "id": "69f5c7c1ebbf52a9749bb95c",
+    "name": "Madison Square Mall",
+    "address": "8th Floor, Food Street, Madison Square Mall, 29 Kashmir Rd, opposite GPO Faisal Shopping Mall, Saddar, Rawalpindi, 46000, Pakistan",
+    "city": "Rawalpindi",
+    "facilities": ["PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.5939764, 73.0516304]
+    }
+  },
+  {
+    "id": "69b997a3677291e4c922bfe4",
+    "name": "Gulberg Greens Islamabad",
+    "address": "LUXUS MALL Shop #37 & 38, Ground Floor, Gulberg Greens, Block B, Islamabad",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6027917, 73.16002929999999]
+    }
+  },
+  {
+    "id": "69a99b0f8852f1aceabef741",
+    "name": "Avenue Mall Lahore",
+    "address": "Store # 1176, Mall of Defence, Lahore Mall of Defence, Rehman Gardens, Lahore, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.48539, 74.40852699999999]
+    }
+  },
+  {
+    "id": "6952a15ad237f26178451362",
+    "name": "Kasoor",
+    "address": "4FH6+FC5, Kot Mir Baz Khan, Kasur, Pakistan",
+    "city": "Kasur",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.1286271, 74.46111239999999]
+    }
+  },
+  {
+    "id": "690a58530fba931fe3da2da5",
+    "name": "Gulbahar Peshawar",
+    "address": "2H6R+HRP, Gulbahar, Peshawar, Pakistan",
+    "city": "Peshawar",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.01145209295475, 71.59195658589647]
+    }
+  },
+  {
+    "id": "68b6e1fee9de55c739cfb6aa",
+    "name": "Mardan",
+    "address": "42QG+QVJ, Mardan, 23200, Pakistan",
+    "city": "Mardan",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.1394625, 72.0271406]
+    }
+  },
+  {
+    "id": "689c5b125215a3b4b963a711",
+    "name": "Shahdrah Lahore",
+    "address": "25 Number Stop, Opposite Gourment Baker's, Shekhupura Road, Jia Musa, Shahdrah",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.616099, 74.277622]
+    }
+  },
+  {
+    "id": "683ad46511347101a4f7a98d",
+    "name": "Township Lahore",
+    "address": "F832+764, College Road, Civic Center Twp Commercial Area Lahore, 54770, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.453099269285673, 74.30069170382632]
+    }
+  },
+  {
+    "id": "67fe1243f8f97ee36e4cedf1",
+    "name": "Emporium Mall",
+    "address": "16M Abdul Haque Rd, Trade Centre Commercial Area Phase 2 Johar Town, Lahore, 54000, Pakistan",
+    "city": "Lahore",
+    "facilities": ["PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.4678861, 74.266003]
+    }
+  },
+  {
+    "id": "67e2da8a8081bb5649fd974b",
+    "name": "Pine Avenue Lahore",
+    "address": "96VX+PCQ, Pine Ave, Wocland Villas Block N Valencia, Lahore, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.394360999999996, 74.24854975889549]
+    }
+  },
+  {
+    "id": "67b147de7c3bf92093158dee",
+    "name": "Bahria Town Civic Center Islamabad",
+    "address": "Civic center Flat A-1, Al-Bahrain Complex, Block A, Civic Center Bahria Town Civic Center Bahria Town, Civic, Islamabad, Punjab 46220, Pakistan",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.5502861, 73.1233415]
+    }
+  },
+  {
+    "id": "67a47156773c43dfd261fb73",
+    "name": "Allama Iqbal Town Lahore",
+    "address": "6-D, Main Boulevard Allama Iqbal Town, Huma Block Allama Iqbal Town, Lahore, Punjab 54000, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5232554, 74.2891459]
+    }
+  },
+  {
+    "id": "6773d553e415444529aa8239",
+    "name": "Dolmen Mall",
+    "address": "FC8P+V54, Sector A DHA Phase 6, Lahore, Pakistan",
+    "city": "Lahore",
+    "facilities": ["PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.46784162826516, 74.43588849464416]
+    }
+  },
+  {
+    "id": "674bc8a2ea5b69949af9aefd",
+    "name": "Faisal Town Lahore",
+    "address": "Ghaus-e-Azam Rd, Block C Faisal Town, Lahore, Punjab, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.472087, 74.3073504]
+    }
+  },
+  {
+    "id": "670dfc453f5ea997afd2ba2d",
+    "name": "Packages Mall",
+    "address": "G009,Entrance 6 Packages Mall, Walton Rd, Nishtar Town, Lahore, Punjab, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.471516872413723, 74.35565346826172]
+    }
+  },
+  {
+    "id": "66f8ef9777b9de703fe360a6",
+    "name": "Jallo Lahore",
+    "address": "Plot # 16, Block B, Canal Forts Housing Society",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.580639, 74.468948]
+    }
+  },
+  {
+    "id": "66cae564bfcf3f2f88055155",
+    "name": "G-9  Mall Islamabad",
+    "address": "Karachi Company, Mangla Rd, G-9 Markaz G 9 Markaz G-9, Islamabad, Islamabad Capital Territory 44090, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["PICK-UP", "DINE IN", "DELIVERY"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6892751, 73.0340071]
+    }
+  },
+  {
+    "id": "66b4bcff34d3ca8a7114c117",
+    "name": "test branch ",
+    "address": "54 Bank Rd, Saddar, Rawalpindi, Punjab 46000, Pakistan",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP", "CARHOP", "DINE IN", "DRIVE-THRU"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7193831, 73.0553912]
+    }
+  },
+  {
+    "id": "66b38e6f50d929a6d91472d4",
+    "name": "Gulberg Lahore",
+    "address": "126 E 1 Gulberg 3, Block E1 Block E 1 Gulberg III, Lahore, Punjab 54660, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5145796, 74.3424112]
+    }
+  },
+  {
+    "id": "66b1efd4ad89ba28d436af6e",
+    "name": "F-10 Markaz Islamabad",
+    "address": "Plot no 2-D Sector F-10 Islamabad",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6935324, 73.01443119999999]
+    }
+  },
+  {
+    "id": "66543a92655d4a0a358ff6ff",
+    "name": "F-7 New Islamabad",
+    "address": "13-K Bhittai Road",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.719194122163, 73.055129931957]
+    }
+  },
+  {
+    "id": "662a10a8b8d0bc9cab49ac09",
+    "name": "test 1",
+    "address": "Bahawalnagar, Punjab, Pakistan",
+    "city": "Bahawalnagar",
+    "facilities": ["PICK-UP", "DELIVERY", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [29.9993536, 73.25497299999999]
+    }
+  },
+  {
+    "id": "660ea139774691997f09a87d",
+    "name": "Giga Mall",
+    "address": "Main Grand Trunk Rd, Defense Housing Authority Sector F DHA Phase II, Islamabad, Islamabad Capital Territory 44000, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.5206638, 73.1589673]
+    }
+  },
+  {
+    "id": "660e9fb4774691997f09933e",
+    "name": "Centaurus Mall",
+    "address": "4 Jinnah Avenue, F 8/4 F-8, Islamabad, Islamabad Capital Territory 44220, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7077281, 73.0497919]
+    }
+  },
+  {
+    "id": "65fff724608a38ce0789d3a4",
+    "name": "Shadbagh Lahore",
+    "address": "23 Shadbagh Rd, Shad Bagh, Lahore, Punjab, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.599207694737732, 74.34220345396729]
+    }
+  },
+  {
+    "id": "65fff2dc608a38ce0789d27d",
+    "name": "Test Branch Karachi ",
+    "address": "Karachi, Karachi City, Sindh, Pakistan",
+    "city": "Karachi",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [24.8607343, 67.0011364]
+    }
+  },
+  {
+    "id": "65dda64e0ba35ac606fd8ad2",
+    "name": "E-11 Markaz Islamabad",
+    "address": "Shop No. 4, Cheezious, Imperial Plaza, Services Society SCHS E 11/2 E-11, Islamabad, 44000, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6998912, 72.9727692]
+    }
+  },
+  {
+    "id": "65ca434943a2df058830a058",
+    "name": "Jail Road Lahore",
+    "address": "Plot No 394, 1 Shadman Colony, opposite Kinnaird College, Shadman 1 Shadman, Lahore, Punjab 54000, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5431356, 74.3220044]
+    }
+  },
+  {
+    "id": "65b7878ee4aecc770bf12db4",
+    "name": "Nespak Lahore",
+    "address": "1A canal bank road, Block A Nespak Housing Society Phase 2 NESPAK Housing Society Phase II Site 1, Lahore, Punjab 54770, Pakistan",
+    "city": "Lahore",
+    "facilities": ["PICK-UP", "DELIVERY", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.4271079, 74.1841072]
+    }
+  },
+  {
+    "id": "658173d45b6fa94186a15ba3",
+    "name": "Test Branch Lhr",
+    "address": "Paragon City Main Blvd, Paragon City, Lahore, Punjab, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "CARHOP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5203696, 74.35874729999999]
+    }
+  },
+  {
+    "id": "6579c4891659fb303c2336b8",
+    "name": "University Road - Peshawar",
+    "address": "Tehkal, Peshawar, Khyber Pakhtunkhwa, Pakistan",
+    "city": "Peshawar",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [34.0076445, 71.5224126]
+    }
+  },
+  {
+    "id": "6509a6ee57211fb674f1a2c4",
+    "name": "Test Branch ISB",
+    "address": "Q645+CW5, Murree Rd, Phulgran, Islamabad, Islamabad Capital Territory, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7454432, 73.18856219999999]
+    }
+  },
+  {
+    "id": "6509a4ff57211fb674f1a269",
+    "name": "Wah Rawalpindi",
+    "address": "Main Grand Trunk Rd, near Sadat PSO Pump, Wah Cantt, Rawalpindi, Punjab, Pakistan",
+    "city": "Wah Cantt",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.7673022, 72.7234582]
+    }
+  },
+  {
+    "id": "6509a4e657211fb674f1a25b",
+    "name": "Golra More Islamabad",
+    "address": "JXF9+VXV Golra Morr, Riphah International Uni Road, Islamabad, Islamabad Capital Territory 46000, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6248409, 72.96995790000001]
+    }
+  },
+  {
+    "id": "6509a41557211fb674f1a237",
+    "name": "Gulshan E Ravi Lahore",
+    "address": "416 ‏Main Blvd Gulshan-e-Ravi, C Block Block C Gulshan-e-Ravi, Lahore, Punjab 54500, Pakistan",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.5503107, 74.2837536]
+    }
+  },
+  {
+    "id": "6509816257211fb674f19bcc",
+    "name": "Sahiwal Main",
+    "address": "GUJJAR AHATA CHOWK NEAR PILOT SCHOOL SHAMI ROAD",
+    "city": "Sahiwal",
+    "facilities": ["dine in", "DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.66947404455973, 73.1121169853556]
+    }
+  },
+  {
+    "id": "6509813c57211fb674f19bbe",
+    "name": "Mian Channu",
+    "address": "MULTAN MIAN CHANNU ROAD, AMIN TRADE CENTER MIAN CHANNU, KHANEWAL PUNJAB",
+    "city": "Mian Channu",
+    "facilities": ["dine in", "DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.436771046371973, 72.34905155916648]
+    }
+  },
+  {
+    "id": "6509811b57211fb674f19bbb",
+    "name": "Pattoki",
+    "address": "SHAHRAH E QUAID E AZAM RD, FAISAL COLONY, PATTOKI, KASUR PUNJAB",
+    "city": "Pattoki",
+    "facilities": ["dine in", "PICK-UP", "DELIVERY"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.023841703446383, 73.84873187885734]
+    }
+  },
+  {
+    "id": "650980f257211fb674f19bad",
+    "name": "Okara",
+    "address": "TEHSIL ROAD OPPOSITE SARAA PETROL PUMP OKARA",
+    "city": "Okara",
+    "facilities": ["dine in", "DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [30.81323415407623, 73.44916372482545]
+    }
+  },
+  {
+    "id": "650980d157211fb674f19b9f",
+    "name": "UET Lahore",
+    "address": "Cheezious-171/A GT ROAD BAGHBANPURA NEAR KFC LAHORE",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.579116272037382, 74.36857808646678]
+    }
+  },
+  {
+    "id": "65097e0357211fb674f19af9",
+    "name": "DHA Phase 4 Lahore",
+    "address": "Cheezious-223 FF SECTOR, DHA PHASE 4, LAHORE",
+    "city": "Lahore",
+    "facilities": ["PICK-UP", "DELIVERY", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.464699228756672, 74.39007759749052]
+    }
+  },
+  {
+    "id": "65097dc357211fb674f19ae5",
+    "name": "J3 Johar Town Lahore",
+    "address": "J3 M A JOHAR TOWN LAHORE",
+    "city": "Lahore",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.4647382234967, 74.25515310718049]
+    }
+  },
+  {
+    "id": "65097d8057211fb674f19ace",
+    "name": "G3 Johar Town Lahore",
+    "address": "446 PLAZA G 3 BLOCK JOHAR TOWN NEAR EURO STORE JOHAR TOWN LAHORE",
+    "city": "Lahore",
+    "facilities": ["DINE IN", "PICK-UP", "DELIVERY"],
+    "location": {
+      "type": "Point",
+      "coordinates": [31.47109399168356, 74.27663758242265]
+    }
+  },
+  {
+    "id": "65097d3e57211fb674f19ac0",
+    "name": "HBK Arena Peshawar",
+    "address": "Hbk Hyper Market Ring Road, Peshawar",
+    "city": "Peshawar",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.97446047566056, 71.47389267267997]
+    }
+  },
+  {
+    "id": "65097b8057211fb674f19a66",
+    "name": "Ghauri Town Islamabad",
+    "address": "AL KAREM PLAZA STREET 8B NEAR ALI ASGHAR MASJID MAIN DOUBLE ROAD PHASE 5 GHOURITOWN ISB",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6133111177359, 73.13172047948328]
+    }
+  },
+  {
+    "id": "65097b5257211fb674f19a58",
+    "name": "Tramri Islamabad",
+    "address": "Chapper Mir Khanal, Tarlai Kalan, Near Tramri Chowk, Islamabad ",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.6427961832128, 73.1604555772138]
+    }
+  },
+  {
+    "id": "65097b2857211fb674f19a4a",
+    "name": "Scheme 3 Rawalpindi",
+    "address": "Plot No. 52, Civic Commercial Area, Chaklala Scheme III, Rawalpindi ",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.584855774752924, 73.08968549465234]
+    }
+  },
+  {
+    "id": "65097afe57211fb674f19a47",
+    "name": "Kalma Chowk Rawalpindi",
+    "address": "Kalma Chowk, Plot No. CB, 369/370 Main Dhamial Rd, Tali Mohri, Rawalpindi, Pakistan",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.5731095, 73.03970389999999]
+    }
+  },
+  {
+    "id": "65097ad657211fb674f19a39",
+    "name": "Saddar Rawalpindi",
+    "address": "M65 6/A, Adam Jee Road, Near GTS Adda, Saddar, Rawalpindi ",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.59660932028442, 73.05305724457797]
+    }
+  },
+  {
+    "id": "65097a8157211fb674f19a2b",
+    "name": "Adyala Rawalpindi",
+    "address": "Syed Fazal Plaza, Near Mani CNG, Khawaja Corporation, Adyala Road, Rawalpindi ",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.55744909077895, 73.06125978756789]
+    }
+  },
+  {
+    "id": "65097a6157211fb674f19a1d",
+    "name": "PWD Islamabad",
+    "address": "342 G, NPF A Block, Main PWD Rd, PWD, Rawalpindi",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.56546665444893, 73.1291180800352]
+    }
+  },
+  {
+    "id": "65097a3257211fb674f19a0f",
+    "name": "Bahria Town Phase 7 Rawalpindi",
+    "address": "Bahria Phase 7, Plot 21-Food Street, Spring North, Bahria Town Phase 7, Rawalpindi",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.529859126928514, 73.0986824363137]
+    }
+  },
+  {
+    "id": "65097a1157211fb674f19a0c",
+    "name": "DHA, Zaraj,GT Road Islamabad",
+    "address": "Gate # 3, opposite Giga Mall, Zaraj Housing Society DHA Phase II, Islamabad, Pakistan",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.5207043, 73.15516509999999]
+    }
+  },
+  {
+    "id": "650979d257211fb674f199fe",
+    "name": "Chandni Chowk Rawalpindi",
+    "address": "407/B, Commercial Market Rd, B-Block, Block B, Satellite Town, Rawalpindi ",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.634337426315284, 73.07035659097407]
+    }
+  },
+  {
+    "id": "6509798d57211fb674f199e5",
+    "name": "Commercial  Market Rawalpindi",
+    "address": "J3Q9+94F, 4th Rd, D Block Block D Satellite Town, Rawalpindi, Punjab, Pakistan",
+    "city": "Rawalpindi",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.63834045936351, 73.06776828257391]
+    }
+  },
+  {
+    "id": "6509796257211fb674f199e2",
+    "name": "I-8 Markaz Islamabad",
+    "address": "Shop No. 26, Pakland Plaza, I-8 Markaz, Islamabad ",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP", "DINE IN"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.66838326446369, 73.07490261165468]
+    }
+  },
+  {
+    "id": "6509793557211fb674f199d4",
+    "name": "G-13 Markaz Islamabad",
+    "address": "Khawaja Plaza, Shop No. 1, G-13/1, Islamabad ",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.64609801164013, 72.96390100530076]
+    }
+  },
+  {
+    "id": "650978fa57211fb674f199c6",
+    "name": "F-11 Markaz Islamabad",
+    "address": "Shop No. 5 & 6, Liberty Square, F-11, Islamabad  ",
+    "city": "Islamabad",
+    "facilities": ["DELIVERY", "DINE IN", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.68419257022, 72.98622831270113]
+    }
+  },
+  {
+    "id": "6509787857211fb674f199ad",
+    "name": "F-7 Old Islamabad",
+    "address": "6-B, Bhittai Road, F-7 Markaz, Islamabad ",
+    "city": "Islamabad",
+    "facilities": ["DINE IN", "DELIVERY", "PICK-UP"],
+    "location": {
+      "type": "Point",
+      "coordinates": [33.719473104435515, 73.05536063518014]
+    }
+  }
+]
